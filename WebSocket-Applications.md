@@ -9,6 +9,8 @@ using (DiscordWebSocketApplication app = new DiscordWebSocketApplication(authent
 }
 ```
 
+For creating the `authenticator`, see the [authentication documentation](./Authentication).
+
 ## Connecting to the Gateway API
 `DiscordWebSocketApplication` provides a `ShardManager` to create connections with the Gateway API. This can be accessed through `DiscordWebSocketApplication.ShardManager`.
 
