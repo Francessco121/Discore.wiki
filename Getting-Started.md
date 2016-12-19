@@ -3,8 +3,10 @@
 
 ## Compile from Source
 If you want to work with the latest unreleased version of Discore you will need:
-- [Visual Studio 2015 with Update 3](https://go.microsoft.com/fwlink/?LinkId=691978)
-- [.NET Core 1.0.1 tools Preview 2](https://go.microsoft.com/fwlink/?LinkID=827546)
+- Visual Studio 2015 with Update 3
+- .NET Core 1.0.1 tools Preview 2
+
+[Which can be obtained here](https://www.microsoft.com/net/core#windowsvs2015).
 
 ## Example Project
 To test that everything has downloaded/built correctly, you can use the simple ping pong example bot:
