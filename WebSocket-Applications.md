@@ -25,3 +25,5 @@ Even though we have not created a `DiscordHttpApplication`, the HTTP API can sti
 ```csharp
 DiscordHttpApi httpApi = app.HttpApi; // assuming app is a DiscordWebSocketApplication
 ```
+
+See the main HTTP API documentation [here](./HTTP-Applications).
