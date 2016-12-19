@@ -5,5 +5,4 @@
 
 ### HTTP
 [Getting Started](./HTTP-Applications)
-
 [Interface Usage](./HTTP-Applications#http-api-interface)
