@@ -8,7 +8,7 @@ If you want to work with the latest unreleased version of Discore you will need:
 
 [Which can be obtained here](https://www.microsoft.com/net/core#windowsvs2015).
 
-## Example Project
+## Example Bot
 To test that everything has downloaded/built correctly, you can use the simple ping pong example bot:
 ```csharp
 using Discore;
