@@ -1,14 +1,12 @@
 [Home](./Home)
 
 ### WebSocket
-[Getting Started](./WebSocket-Applications)
+- [Getting Started](./WebSocket-Applications)
 
 ### HTTP
-[Getting Started](./HTTP-Applications)
-
-[Interface Usage](./HTTP-Applications#http-api-interface)
+- [Getting Started](./HTTP-Applications)
+- [Interface Usage](./HTTP-Applications#http-api-interface)
 
 ### Miscellaneous
-[Authentication](./Authentication)
-
-[Logging](./Logging)
+- [Authentication](./Authentication)
+- [Logging](./Logging)
