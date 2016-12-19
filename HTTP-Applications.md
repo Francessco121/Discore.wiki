@@ -8,6 +8,8 @@ DiscordHttpApplication app = new DiscordHttpApplication(authenticator);
 DiscordHttpApi httpApi = app.HttpApi;
 ```
 
+For creating the `authenticator`, see the [authentication documentation](./Authentication).
+
 ## HTTP API Interface
 The `DiscordHttpApi` object provided from either a `DiscordHttpApplication` or a `DiscordWebSocketApplication` provides a simple interface with the Discord API that matches the way the HTTP API was broken down in [Discord's API documentation](https://discordapp.com/developers/docs/intro) (referring to the "resources" section).
 
