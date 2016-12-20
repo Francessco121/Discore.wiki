@@ -2,6 +2,7 @@
 
 ### WebSocket
 - [Getting Started](./WebSocket-Applications)
+- [Sharding](./Sharding)
 
 ### HTTP
 - [Getting Started](./HTTP-Applications)
