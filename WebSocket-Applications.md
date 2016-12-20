@@ -22,6 +22,8 @@ Shard shard = app.ShardManager.CreateSingleShard(); // assuming app is a Discord
 shard.Start();
 ```
 
+For more information on using shards and the Gateway API, [see the main documentation](./Sharding).
+
 ## HTTP API Usage
 Even though we have not created a `DiscordHttpApplication`, the HTTP API can still be accessed through `DiscordWebSocketApplication.HttpApi`:
 ```csharp
