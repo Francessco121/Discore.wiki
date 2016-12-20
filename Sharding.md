@@ -35,6 +35,12 @@ app.ShardManager.CreateShards(shardIds, totalShards);
 app.ShardManager.StartShards();
 ```
 
+If your application needs to automatically get the number of required shards for your application, the HTTP implementation provides a method for this:
+
+```csharp
+int requiredShards = await app.HttpApi.Gateway.GetBotRequiredShards();
+```
+
 ## Gateway Interaction
 Each shard instance manages a separate connection to the Discord Gateway API. This is available through `shard.Gateway`. This interface provides events for Discord gateway events, as well as methods for interacting directly with it such as updating a bot user's status.
 
