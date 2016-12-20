@@ -1,0 +1,55 @@
+In order to work with any WebSocket connection in Discore, a shard is required. If you are working on a public Discord bot, eventually you will need to create multiple shards.
+
+For information on how sharding works with the Discord API, [see Discord's documentation](https://discordapp.com/developers/docs/topics/gateway#sharding).
+
+## Sharding Methods
+
+### Single Shard Applications
+If you know your application only requires a single shard or you are testing things, Discore can create and manage a single shard:
+
+```csharp
+Shard shard = app.ShardManager.CreateSingleShard();
+shard.Start();
+```
+
+### Automatic Minimum Shards
+If you are not sure how many shards your application will require or want this to be handled automatically, Discore can query the Discord API and create the minimum number of required shards for your application:
+
+```csharp
+app.ShardManager.CreateMinimumRequiredShards();
+app.ShardManager.StartShards();
+```
+
+### A Set Of Shards
+The Discore `ShardManager` can be used to manage any number of specific shards, rather than all of them. This can be very useful for example if your application creates a new process for each shard.
+
+```csharp
+// For this example we will use a bot that requires 6 shards.
+int totalShards = 6;
+
+// However, this process will only handle the first 3.
+int[] shardIds = new int[] { 0, 1, 2 };
+
+// Create and start the 3 shards.
+app.ShardManager.CreateShards(shardIds, totalShards);
+app.ShardManager.StartShards();
+```
+
+## Handling Shard Errors
+For any non-fatal error a shard's gateway connection encounters, the shard will automatically seamlessly reconnect. However, in the event a shard does encounter a fatal error, the `Shard.OnFailure` event will be fired.
+
+An example of a shard failure is when the gateway fails to authenticate:
+```csharp
+shard.OnFailure += Shard_OnFailure;
+
+...
+
+private static void Shard_OnFailure(object sender, ShardFailureEventArgs e)
+{
+    if (e.Reason == ShardFailureReason.AuthenticationFailed)
+    {
+        // At this point, the entire DiscordWebSocketApplication will most likely need
+        // the correct authentication and then be restarted completely... :(
+    }
+}
+```
