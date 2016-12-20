@@ -35,6 +35,20 @@ app.ShardManager.CreateShards(shardIds, totalShards);
 app.ShardManager.StartShards();
 ```
 
+## Gateway Interaction
+Each shard instance manages a separate connection to the Discord Gateway API. This is available through `shard.Gateway`. This interface provides events for Discord gateway events, as well as methods for interacting directly with it such as updating a bot user's status.
+
+```csharp
+shard.Gateway.OnMessageCreated += Gateway_OnMessageCreated;
+
+...
+
+private static void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
+{
+    // Someone sent a message somewhere...
+}
+```
+
 ## Handling Shard Errors
 For any non-fatal error a shard's gateway connection encounters, the shard will automatically seamlessly reconnect. However, in the event a shard does encounter a fatal error, the `Shard.OnFailure` event will be fired.
 
@@ -51,5 +65,19 @@ private static void Shard_OnFailure(object sender, ShardFailureEventArgs e)
         // At this point, the entire DiscordWebSocketApplication will most likely need
         // the correct authentication and then be restarted completely... :(
     }
+}
+```
+
+## Automatic Shard Reconnections
+In the event a shard does automatically reconnect internally, the `Shard.OnReconnected` event will be fired. This is important to implement, because some state on your application may be lost, for example the user status.
+
+```csharp
+shard.OnReconnected += Shard_OnReconnected;
+
+...
+
+private static void Shard_OnReconnected(object sender, ShardEventArgs e)
+{
+    e.Shard.Gateway.UpdateStatus("I'm a robot!");
 }
 ```
