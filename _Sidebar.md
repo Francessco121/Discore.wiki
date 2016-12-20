@@ -3,6 +3,7 @@
 ### WebSocket
 - [Getting Started](./WebSocket-Applications)
 - [Sharding](./Sharding)
+- [Caching](./Gateway-Caching)
 
 ### HTTP
 - [Getting Started](./HTTP-Applications)
