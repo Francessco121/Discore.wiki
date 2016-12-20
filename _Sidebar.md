@@ -11,4 +11,5 @@
 
 ### Miscellaneous
 - [Authentication](./Authentication)
+- [Permission Checking](./Permission-Checking)
 - [Logging](./Logging)
