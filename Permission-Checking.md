@@ -30,3 +30,5 @@ private static void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
     }
 }
 ```
+
+For information on how to subscribe to this event, [see the sharding documentation](./Sharding#gateway-interaction).
