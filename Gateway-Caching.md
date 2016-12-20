@@ -1,6 +1,6 @@
 Each shard contains its own local memory cache of state of the Discord API. This contains lots of information not directly available through some objects, such as lists of channels in each guild.
 
-Every object representing state in the Discord API (e.g. `DiscordUser`, `DiscordGuild`, etc.) is immutable. To get an object representing the most up-to-date state, it must be either retrieved from the HTTP API, or pulled from cache.
+**Every object representing state in the Discord API (e.g. `DiscordUser`, `DiscordGuild`, etc.) is immutable**. To get an object representing the most up-to-date state, it must be either retrieved from the HTTP API, or pulled from cache.
 
 The cache is broken down into a tree, starting with `DiscoreCache`. Any object in the Discord API that contains nested data, for example a guild, has its own cache (e.g. `DiscoreGuildCache`). These "nested caches" contain a `Value` property which will return the most up-to-date state for the object it represents, as well as other properties for the data of any nested objects.
 
