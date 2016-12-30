@@ -21,7 +21,7 @@ DiscordUser user = await httpApi.Users.Get(userId);
 ```
 
 ## Handling API Errors
-If a request happens to trigger an API error, a `DiscordHttpApiException` will be thrown from end of the interface methods. This exception contains the Discord HTTP API error code, as well as the HTTP status code associated with the response.
+If a request happens to trigger an API error, a `DiscordHttpApiException` will be thrown from the interface method. This exception contains the Discord HTTP API error code, as well as the HTTP status code associated with the response.
 
 Example usage:
 ```csharp
