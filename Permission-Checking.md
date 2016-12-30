@@ -1,4 +1,4 @@
-Discore provides a helper class for calculating whether a user has a certain permission. These is available through `DiscordPermissionHelper`.
+Discore provides a helper class for calculating whether a user has a certain permission. This is available through `DiscordPermissionHelper`.
 
 ### Example: `!delete` Command
 If you are creating a public bot, this can be used for example to prevent users without the `ManageMessages` permission from using a bot command that can mass-delete messages.
