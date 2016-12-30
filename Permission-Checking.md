@@ -19,6 +19,8 @@ private static void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
         // Get the cache of the member who sent this message.
         DiscoreMemberCache memberCache = guildCache.Members.Get(message.Author.Id);
 
+        // Note: You will most likely want to check if guildCache and memberCache were retrieved successfully.
+
         if (message.Content.StartsWith("!delete"))
         {
             // Check if this user has permission to use this command in this channel.
