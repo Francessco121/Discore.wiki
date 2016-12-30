@@ -13,3 +13,6 @@ DiscordBotUserToken authenticator = new DiscordBotUserToken(token);
 
 ### OAuth 2 Client Credentials
 To be implemented soon!
+
+### Username and Password
+To be implemented soon!
