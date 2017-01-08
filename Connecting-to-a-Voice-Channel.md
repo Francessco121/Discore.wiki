@@ -1,3 +1,5 @@
+**Note:** It's worth pointing out here that the voice API is only available for WebSocket applications.
+
 Each shard contains a `ShardVoiceManager` available through `Shard.Voice`. The `ShardVoiceManager` keeps track of all open voice connections to guilds that are managed by that shard.
 
 ## Create a Voice Connection
