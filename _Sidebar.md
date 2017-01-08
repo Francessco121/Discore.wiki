@@ -7,6 +7,7 @@
 
 ### Voice
 - [Connecting](./Connecting-to-a-Voice-Channel)
+- [Sending Data](./Sending-Voice-Data)
 
 ### HTTP
 - [Getting Started](./HTTP-Applications)
