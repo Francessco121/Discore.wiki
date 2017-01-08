@@ -32,3 +32,8 @@ Invalidation occurs during the following scenarios:
 
 ## Handling Errors
 When a fatal error occurs within a voice connection, the `OnError` event is fired with the details. When this occurs, the Discord user will automatically be removed from the voice channel and a new `DiscordVoiceConnection` will need to be created.
+
+## Continuation
+For information on how to send/receive voice data see:
+- [Sending Voice Data](./Sending-Voice-Data)
+- [Receiving Voice Data](./Receiving-Voice-Data)
