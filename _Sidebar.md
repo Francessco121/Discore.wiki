@@ -6,7 +6,7 @@
 - [Caching](./Gateway-Caching)
 
 ### Voice
-- [Prerequisites](./Voice-Prerequisites)
+- [Getting Started](./Voice-Prerequisites)
 - [Connecting](./Connecting-to-a-Voice-Channel)
 - [Sending Data](./Sending-Voice-Data)
 - [Receiving Data](./Receiving-Voice-Data)
