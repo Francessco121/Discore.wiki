@@ -5,6 +5,9 @@
 - [Sharding](./Sharding)
 - [Caching](./Gateway-Caching)
 
+### Voice
+- [Connecting](./Connecting-to-a-Voice-Channel)
+
 ### HTTP
 - [Getting Started](./HTTP-Applications)
 - [Interface Usage](./HTTP-Applications#http-api-interface)
