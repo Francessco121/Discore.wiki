@@ -55,6 +55,9 @@ private static void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
 }
 ```
 
+## Voice Connections
+Each shard contains a `ShardVoiceManager` available through `Shard.Voice`. Please [see the main voice documentation here](./Voice-Prerequisites) for more information.
+
 ## Handling Shard Errors
 For any non-fatal error a shard's gateway connection encounters, the shard will automatically seamlessly reconnect. However, in the event a shard does encounter a fatal error, the `Shard.OnFailure` event will be fired.
 
