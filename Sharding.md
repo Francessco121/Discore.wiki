@@ -9,15 +9,15 @@ If you know your application only requires a single shard or you are testing thi
 
 ```csharp
 Shard shard = app.ShardManager.CreateSingleShard();
-shard.Start();
+await shard.StartAsync(CancellationToken.None);
 ```
 
 ### Automatic Minimum Shards
 If you are not sure how many shards your application will require or want this to be handled automatically, Discore can query the Discord API and create the minimum number of required shards for your application:
 
 ```csharp
-app.ShardManager.CreateMinimumRequiredShards();
-app.ShardManager.StartShards();
+await app.ShardManager.CreateMinimumRequiredShardsAsync();
+await Task.WhenAll(app.ShardManager.StartShardsAsync(CancellationToken.None));
 ```
 
 ### A Set Of Shards
@@ -32,7 +32,7 @@ int[] shardIds = new int[] { 0, 1, 2 };
 
 // Create and start the 3 shards.
 app.ShardManager.CreateShards(shardIds, totalShards);
-app.ShardManager.StartShards();
+await Task.WhenAll(app.ShardManager.StartShardsAsync(CancellationToken.None));
 ```
 
 If your application needs to automatically get the number of required shards for your application, the HTTP implementation provides a method for this:
@@ -85,8 +85,8 @@ shard.OnReconnected += Shard_OnReconnected;
 
 ...
 
-private static void Shard_OnReconnected(object sender, ShardEventArgs e)
+private static async void Shard_OnReconnected(object sender, ShardEventArgs e)
 {
-    e.Shard.Gateway.UpdateStatus("I'm a robot!");
+    await e.Shard.Gateway.UpdateStatusAsync("I'm a robot!");
 }
 ```
