@@ -16,7 +16,7 @@ DiscordVoiceConnection connection = shard.Voice.CreateConnection(voiceChannel);
 Creating a voice connection does not actually initiate the connection, this must be done manually. This is done manually to allow the application to stately subscribe to events like `DiscordVoiceConnection.OnConnected`.
 
 ```csharp
-connection.Connect();
+await connection.ConnectAsync();
 ```
 
 It's as easy as that! The `OnConnected` event will be fired when the handshake is finished, but during that time the voice connection is still fully usable.
