@@ -14,9 +14,13 @@ For creating the `authenticator`, see the [authentication documentation](./Authe
 `DiscordHttpApplication` and `DiscordWebSocketApplication` both optionally take an `InitialHttpApiSettings` argument. `InitialHttpApiSettings` lets you change the way Discore works with the Discord HTTP API.
 
 ### Options In `InitialHttpApiSettings`
-`RetryWhenRateLimited` (default: `true`): Sets whether rate limited requests should be resent. Additionally, this can be changed after an application is created by setting `DiscordHttpApi.RetryWhenRateLimited`.
+####`RetryWhenRateLimited`####
+Default: `true`.
+Sets whether rate limited requests should be resent. Additionally, this can be changed after an application is created by setting `DiscordHttpApi.RetryWhenRateLimited`.
 
-`RateLimitHandlingMethod` (default: `RateLimitHandlingMethod.Throttle`): Sets how rate limits should be handled locally, options are:
+####`RateLimitHandlingMethod`####
+Default: `RateLimitHandlingMethod.Throttle`.
+Sets how rate limits should be handled locally, options are:
 - `Throttle`: Prevents being rate limited by placing requests into a queue and only sending them out when it is safe. Avoids 429's 99% of the time. **Note**: the queue is per rate-limited route, instead of effecting every type of request globally.
 - `Minimal`: Doesn't try to control requests, but forces requests to wait after a 429 is received.
 
