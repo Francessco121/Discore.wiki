@@ -18,4 +18,5 @@
 ### Miscellaneous
 - [Authentication](./Authentication)
 - [Permission Checking](./Permission-Checking)
+- [Updating Messages](./Updating-Messages)
 - [Logging](./Logging)
