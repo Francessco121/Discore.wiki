@@ -13,7 +13,7 @@ DiscordVoiceConnection connection = shard.Voice.CreateConnection(voiceChannel);
 **Note:** If a connection to the given voice channel already exists, `CreateConnection` returns the existing connection instead of a new one being created.
 
 ## Initiate the Connection
-Creating a voice connection does not actually initiate the connection, this must be done manually. This is done manually to allow the application to stately subscribe to events like `DiscordVoiceConnection.OnConnected`.
+Creating a voice connection does not actually initiate the connection, this must be done manually. This is done manually to allow the application to safely subscribe to events like `DiscordVoiceConnection.OnConnected`.
 
 ```csharp
 await connection.ConnectAsync();
