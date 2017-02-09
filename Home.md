@@ -9,7 +9,7 @@ If you want to work with the latest unreleased version of Discore you will need:
 - [.NET Core 1.1 SDK](https://www.microsoft.com/net/download/core#/current)
 
 OR
-- [Visual Studio 2017 RC](https://www.microsoft.com/net/core#windowsvs2017) with the ".NET Core and Docker (Preview)" workload
+- [Visual Studio 2017 RC](https://www.microsoft.com/net/core#windowsvs2017) with the ".NET Core and Docker" workload
 
 ### Choose your type of Discord application
 - [Realtime WebSocket applications](./WebSocket-Applications).
