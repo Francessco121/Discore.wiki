@@ -6,6 +6,13 @@ Every object representing state in the Discord API (e.g. `DiscordUser`, `Discord
 ### Cache Structure
 The cache is broken down into a tree, starting with `DiscoreCache`. Any object in the Discord API that contains nested data, for example a guild, has its own cache (e.g. `DiscoreGuildCache`). These "nested caches" contain a `Value` property which will return the most up-to-date state for the object it represents, as well as other properties for the data of any nested objects.
 
+### Cache Clearing
+The cache is cleared in two scenarios to avoid stale and/or non-updateable data from being available:
+- Manually stopping a shard.
+- If the shard's gateway connection starts a new session.
+
+If the cache is cleared automatically, for example due to a new gateway session, the cache will be repopulated immediately with up-to-date data.
+
 ### Example: Message Handling
 ```csharp
 shard.Gateway.OnMessageCreated += Gateway_OnMessageCreated;
