@@ -6,14 +6,14 @@ When sending voice data to Discord, the data must be in [PCM form](https://en.wi
 ### Speaking State
 Before voice data can be sent, the speaking state of the voice connection must be `true`. This will cause the user to appear as speaking. When voice data is finished being sent, this can be set back to `false` to indicate it's done.
 
-This is set through the `DiscordVoiceConnection.SetSpeaking` method can be checked through the `IsSpeaking` property:
+This is set through the `DiscordVoiceConnection.SetSpeakingAsync` method and can be checked through the `IsSpeaking` property:
 ```csharp
 // Assume variable voice is our connection.
 DiscordVoiceConnection voice = ...;
 
 // Set speaking if not already
 if (!voice.IsSpeaking)
-    voice.SetSpeaking(true);
+    await voice.SetSpeakingAsync(true);
 ```
 
 ## Sending Voice Data
