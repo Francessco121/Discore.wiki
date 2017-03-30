@@ -8,8 +8,12 @@
 The project can be built with [Visual Studio 2017](https://www.visualstudio.com/downloads/) (e.g. via the ".NET Core 1.0 - 1.1 development tools").
 
 ### 2. Choose your type of Discord application
-- [Realtime WebSocket applications](./WebSocket-Applications).
-- [HTTP API interfacing only](./HTTP-Applications).
+Applications using Discore are not required to use all three of the APIs. Instead, applcations only need to use the APIs they need as well as the dependencies of those APIs. For example: applications that just need the HTTP API require nothing else, while applications using the voice API require a Gateway connection, and a Gateway connection requires the HTTP API:
+
+HTTP < Gateway < Voice
+
+- [Voice or Gateway usage](./WebSocket-Applications).
+- [HTTP only](./HTTP-Applications).
 
 ## Example Bot: Ping Pong
 If you wish to test your Discore installation, try this example bot. Just enter your bot's user token for the `token` variable and fire away!
