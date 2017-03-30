@@ -19,7 +19,7 @@ To make a single connection to the Gateway API:
 // Create a single shard for our application.
 Shard shard = app.ShardManager.CreateSingleShard(); // assuming app is a DiscordWebSocketApplication
 // Start the shard, which will initiate the Gateway connection.
-shard.Start();
+await shard.StartAsync(CancellationToken.None);
 ```
 
 For more information on using shards and the Gateway API, [see the main documentation](./Sharding).
