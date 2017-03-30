@@ -19,4 +19,5 @@
 - [Authentication](./Authentication)
 - [Permission Checking](./Permission-Checking)
 - [Updating Messages](./Updating-Messages)
+- [Attachments in Embeds](./Attachments-Within-Embeds)
 - [Logging](./Logging)
