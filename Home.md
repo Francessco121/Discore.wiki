@@ -1,21 +1,19 @@
 ## Getting Started
-### Pre-built Downloads
+### 1. Acquire Discore
+
+#### Pre-built Downloads
 [Pre-built releases can be downloaded via NuGet here.](https://www.nuget.org/packages/Discore/)
 
-### Compile from Source
-If you want to work with the latest unreleased version of Discore you will need:
-- [Visual Studio 2015 with Update 3](https://www.microsoft.com/net/core#windowsvs2015)
-- [.NET Core 1.0.1 Tools Preview 2](https://www.microsoft.com/net/core#windowsvs2015)
-- [.NET Core 1.1 SDK](https://www.microsoft.com/net/download/core#/current)
+#### Compile from Source
+The project can be built with [Visual Studio 2017](https://www.visualstudio.com/downloads/) (e.g. via the ".NET Core 1.0 - 1.1 development tools").
 
-OR
-- [Visual Studio 2017 RC](https://www.microsoft.com/net/core#windowsvs2017) with the ".NET Core and Docker" workload
-
-### Choose your type of Discord application
+### 2. Choose your type of Discord application
 - [Realtime WebSocket applications](./WebSocket-Applications).
 - [HTTP API interfacing only](./HTTP-Applications).
 
 ## Example Bot: Ping Pong
+If you wish to test your Discore installation, try this example bot. Just enter your bot's user token for the `token` variable and fire away!
+
 ```csharp
 using Discore;
 using Discore.WebSocket;
