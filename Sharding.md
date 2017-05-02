@@ -9,7 +9,7 @@ If you know your application only requires a single shard or you are testing thi
 
 ```csharp
 Shard shard = app.ShardManager.CreateSingleShard();
-await shard.StartAsync(CancellationToken.None);
+await shard.StartAsync();
 ```
 
 ### Automatic Minimum Shards
@@ -17,7 +17,7 @@ If you are not sure how many shards your application will require or want this t
 
 ```csharp
 await app.ShardManager.CreateMinimumRequiredShardsAsync();
-await Task.WhenAll(app.ShardManager.StartShardsAsync(CancellationToken.None));
+await Task.WhenAll(app.ShardManager.StartShardsAsync());
 ```
 
 ### A Set Of Shards
@@ -32,7 +32,7 @@ int[] shardIds = new int[] { 0, 1, 2 };
 
 // Create and start the 3 shards.
 app.ShardManager.CreateShards(shardIds, totalShards);
-await Task.WhenAll(app.ShardManager.StartShardsAsync(CancellationToken.None));
+await Task.WhenAll(app.ShardManager.StartShardsAsync());
 ```
 
 If your application needs to automatically get the number of required shards for your application, the HTTP implementation provides a method for this:
