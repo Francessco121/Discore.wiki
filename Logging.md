@@ -18,6 +18,9 @@ Discore breaks down message logs into four types:
 - Warning (e.g. unexpected non-fatal events)
 - Error (e.g. fatal events such as abnormal socket disconnections)
 
+## Filtering
+Log messages can be disabled at a global level via `DiscoreLogger.MinimumLevel`. Unless Discore is compiled with the DEBUG preprocessor, this defaults to `DiscoreLogType.Info` (otherwise `DiscoreLogType.Verbose`). Verbose messages are filtered out by default for performance reasons. For example, a bot that has voice chat support serving hundreds of guilds does not need the verbose messages created from voice sockets connecting and disconnecting constantly.
+
 ## Extending The Logger
 If you wish to use the Discore logger as your application's logger, a `DiscoreLogger` can be created with a prefix. Each logger is meant for a certain area of the application, with the prefix being a short description of that area.
 
