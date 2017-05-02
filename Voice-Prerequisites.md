@@ -5,7 +5,7 @@ Discore expects the libsodium and opus binaries to be named `libsodium` and `opu
 ## Adding to Visual Studio Projects
 **Note:** This is only necessary if `libsodium` or `opus` are not available globally on the target system.
 
-Assuming this is a .NET Core project, the binaries need to be dropped in the same directory as the `.xproj` (or `.csproj` if using Visual Studio 2017 RC). When publishing the project, the binaries need to be in the same directory as the application binary.
+Assuming this is a .NET Core project, the binaries need to be dropped in the same directory as the `.csproj`. When publishing the project, the binaries need to be in the same directory as the application binary.
 
 ## Pre-Compiled Windows Binaries
 If your application is targeting Windows, the Discore repository contains tested pre-compiled 32 and 64-bit binaries [which can be downloaded here](https://github.com/BundledSticksInkorperated/Discore/tree/master/lib/windows).
