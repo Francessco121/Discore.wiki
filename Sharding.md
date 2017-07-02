@@ -1,3 +1,6 @@
+#### Note: This wiki page is for Discore 2.x!
+***
+
 In order to work with any WebSocket connection in Discore, a shard is required. If you are working on a public Discord bot, eventually you will need to create multiple shards.
 
 For information on how sharding works with the Discord API, [see Discord's documentation](https://discordapp.com/developers/docs/topics/gateway#sharding).
