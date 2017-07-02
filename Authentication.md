@@ -1,3 +1,6 @@
+#### Note: This wiki page is for Discore 2.x!
+***
+
 Discore supports multiple methods of authenticating with the Discord API.
 
 ## Authenticators
