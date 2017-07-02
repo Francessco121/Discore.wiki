@@ -1,4 +1,5 @@
 [Home](./Home)
+[2.x -> 3.x Migration Guide](./2.x-to-3.x-Migration-Guide)
 
 ### WebSocket
 - [Getting Started](./WebSocket-Applications)
