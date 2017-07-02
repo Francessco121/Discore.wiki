@@ -1,3 +1,6 @@
+#### Note: This wiki page is for Discore 2.x!
+***
+
 When uploading files as attachments via the `UploadFile` methods, these attachments can be used within embeds for the same message. When this is done, the attachment will not show up twice, instead it will essentially just be moved.
 
 To do this, simply pass the string `"attachment://file_name.ext"` to `DiscordEmbedBuilder.SetImage` where `file_name.ext` is the exact name used when calling `UploadFile`.
