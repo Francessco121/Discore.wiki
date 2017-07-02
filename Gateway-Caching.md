@@ -1,3 +1,6 @@
+#### Note: This wiki page is for Discore 2.x!
+***
+
 Each shard contains its own local memory cache of state of the Discord API available through `shard.Cache`. This contains lots of information not directly available through some objects, such as lists of channels in each guild.
 
 ### Immutability
