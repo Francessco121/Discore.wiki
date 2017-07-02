@@ -1,3 +1,6 @@
+#### Note: This wiki page is for Discore 2.x!
+***
+
 Discore provides a helper class for calculating whether a user has a certain permission. This is available through `DiscordPermissionHelper`.
 
 ### Example: `!delete` Command
