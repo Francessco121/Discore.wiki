@@ -1,3 +1,6 @@
+#### Note: This wiki page is for Discore 2.x!
+***
+
 If your Discord application does not require realtime interaction with the Discord API or does not have a bot user, Discore can be used as a simple interface with the Discord HTTP API.
 
 To use Discore for just HTTP API usage, simply:
