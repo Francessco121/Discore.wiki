@@ -1,3 +1,6 @@
+#### Note: This wiki page is for Discore 2.x!
+***
+
 ## Getting Started
 ### 1. Acquire Discore
 
