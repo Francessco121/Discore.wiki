@@ -1,3 +1,6 @@
+#### Note: This wiki page is for Discore 2.x!
+***
+
 WebSocket applications are meant for realtime interactions with the Discore API, such as a bot user. Using Discore for WebSocket use will give your application access to Discord's Gateway API.
 
 To use Discore for a WebSocket application is very simple:
