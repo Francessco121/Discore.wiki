@@ -12,7 +12,7 @@ shard.Gateway.OnMessageCreated += Gateway_OnMessageCreated;
 
 ...
 
-private static async void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
+private static void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
 {
      // Add each new message to the dictionary.
      messages.TryAdd(e.Message.Id, e.Message);
