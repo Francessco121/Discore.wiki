@@ -1,6 +1,3 @@
-#### Note: This wiki page is for Discore 2.x!
-***
-
 Discore provides a helper class for calculating whether a user has a certain permission. This is available through `DiscordPermissionHelper`.
 
 ### Example: `!delete` Command
@@ -10,30 +7,24 @@ If you are creating a public bot, this can be used for example to prevent users 
 private static void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
 {
     DiscordMessage message = e.Message;
-    DiscoreCache cache = e.Shard.Cache;
+    DiscordShardCache cache = e.Shard.Cache;
 
-    // Get the text channel the message was sent in, from cache and expect it to be a guild channel.
-    DiscordGuildTextChannel guildTextChannel = cache.Channels.Get(message.ChannelId) as DiscordGuildTextChannel;
-    if (guildTextChannel != null)
+    // Note: This example assumes that this message originated from a guild channel, 
+    // and that everything is available in the cache.
+    // Applications should take care in obtaining this information safely.
+
+    DiscordGuildTextChannel guildTextChannel = cache.GetGuildTextChannel(message.ChannelId);
+    DiscordGuild guild = cache.GetGuild(guildTextChannel.GuildId);
+    DiscordGuildMember member = cache.GetGuildMember(guild.Id, message.Author.Id);
+
+    if (message.Content.StartsWith("!delete"))
     {
-        // Get the cache of the guild the channel is in.
-        DiscoreGuildCache guildCache = cache.Guilds.Get(guildTextChannel.GuildId);
-
-        // Get the cache of the member who sent this message.
-        DiscoreMemberCache memberCache = guildCache.Members.Get(message.Author.Id);
-
-        // Note: You will most likely want to check if guildCache and memberCache were retrieved successfully.
-
-        if (message.Content.StartsWith("!delete"))
+        // Check if this user has permission to use this command in this channel.
+        if (DiscordPermissionHelper.HasPermission(DiscordPermission.ManageMessages, 
+            member, guild, guildTextChannel))
         {
-            // Check if this user has permission to use this command in this channel.
-            if (DiscordPermissionHelper.HasPermission(DiscordPermission.ManageMessages, memberCache.Value, guildCache.Value, guildTextChannel))
-            {
-                // Handle !delete command...
-            }
+            // Handle !delete command...
         }
     }
 }
 ```
-
-For information on how to subscribe to this event, [see the sharding documentation](./Sharding#gateway-interaction).

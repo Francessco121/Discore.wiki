@@ -1,6 +1,3 @@
-#### Note: This wiki page is for Discore 2.x!
-***
-
 ## Getting Started
 ### 1. Acquire Discore
 
@@ -10,27 +7,22 @@
 #### Compile from Source
 The project can be built with [Visual Studio 2017](https://www.visualstudio.com/downloads/) (e.g. via the ".NET Core 1.0 - 1.1 development tools").
 
-### 2. Choose your type of Discord application
-Applications using Discore are not required to use all three of the APIs. Instead, applcations only need to use the APIs they need as well as the dependencies of those APIs. For example: applications that just need the HTTP API require nothing else, while applications using the voice API require a Gateway connection, and a Gateway connection requires the HTTP API:
-
-HTTP < Gateway < Voice
-
-- [Voice or Gateway usage](./WebSocket-Applications).
-- [HTTP only](./HTTP-Applications).
-
-## Example Bot: Ping Pong
-If you wish to test your Discore installation, try this example bot. Just enter your bot's user token for the `token` variable and fire away!
+### 2. (Optional) Try the Example Bot
+If you wish to test your Discore installation, try this example bot. Just enter your bot's user token for the `TOKEN` constant and fire away!
 
 ```csharp
 using Discore;
 using Discore.Http;
 using Discore.WebSocket;
+using System;
 using System.Threading.Tasks;
 
 namespace DiscorePingPong
 {
     public class Program
     {
+        DiscordHttpClient http;
+
         public static void Main(string[] args)
         {
             Program program = new Program();
@@ -39,42 +31,41 @@ namespace DiscorePingPong
 
         public async Task Run()
         {
-            // Create authenticator using a bot user token.
-            DiscordBotUserToken token = new DiscordBotUserToken("<bot user token goes here>");
+            const string TOKEN = "<bot user token goes here>";
 
-            // Create a WebSocket application.
-            DiscordWebSocketApplication app = new DiscordWebSocketApplication(token);
+            // Create an HTTP client.
+            http = new DiscordHttpClient(TOKEN);
 
-            // Create and start a single shard.
-            Shard shard = app.ShardManager.CreateSingleShard();
-            await shard.StartAsync();
+            // Create a single shard.
+            using (Shard shard = new Shard(TOKEN, 0, 1))
+            {
+                // Subscribe to the message creation event.
+                shard.Gateway.OnMessageCreated += Gateway_OnMessageCreated;
 
-            // Subscribe to the message creation event.
-            shard.Gateway.OnMessageCreated += Gateway_OnMessageCreated;
+                // Start the shard.
+                await shard.StartAsync();
+                Console.WriteLine("Bot started!");
 
-            // Wait for the shard to end before closing the program.
-            while (shard.IsRunning)
-                await Task.Delay(1000);
+                // Wait for the shard to end before closing the program.
+                await shard.WaitUntilStoppedAsync();
+            }
         }
 
-        private static async void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
+        private async void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
         {
             Shard shard = e.Shard;
             DiscordMessage message = e.Message;
 
-            if (message.Author == shard.User)
+            if (message.Author.Id == shard.UserId)
                 // Ignore messages created by our bot.
                 return;
 
             if (message.Content == "!ping")
             {
-                // Grab the DM or guild text channel this message was posted in from cache.
-                ITextChannel textChannel = (ITextChannel)shard.Cache.Channels.Get(message.ChannelId);
-
                 try
                 {
                     // Reply to the user who posted "!ping".
-                    await textChannel.CreateMessage($"<@!{message.Author.Id}> Pong!");
+                    await http.CreateMessage(message.ChannelId, $"<@!{message.Author.Id}> Pong!");
                 }
                 catch (DiscordHttpApiException) { /* Message failed to send... :( */ }
             }
@@ -82,3 +73,10 @@ namespace DiscorePingPong
     }
 }
 ```
+
+### 3. Start building your own bot
+All that's left now is to build your bot!
+
+See the following major sections to learn more:
+- [HTTP Clients](./HTTP-Client)
+- [Shards](./Shards)

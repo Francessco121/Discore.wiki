@@ -1,6 +1,3 @@
-#### Note: This wiki page is for Discore 2.x!
-***
-
 Since the Discord API only sends partial versions of messages on a message update event, Discore provides a way to take an older version of a message and combine it with the newer partial.
 
 Discore does not cache messages locally, so in order to do this effectively the application will need to store them manually. For the sake of example, lets say messages for a particular channel are saved in a dictionary:

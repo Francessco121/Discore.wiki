@@ -1,13 +1,10 @@
-#### Note: This wiki page is for Discore 2.x!
-***
-
 ## Setup
 
 ### Data Requirements
 When sending voice data to Discord, the data must be in [PCM form](https://en.wikipedia.org/wiki/Pulse-code_modulation). A good tool that can convert many audio formats to PCM is [ffmpeg](https://ffmpeg.org/).
 
 ### Speaking State
-Before voice data can be sent, the speaking state of the voice connection must be `true`. This will cause the user to appear as speaking. When voice data is finished being sent, this can be set back to `false` to indicate it's done.
+Before voice data can be sent, the speaking state of the voice connection must be `true`. When voice data is finished being sent, this can be set back to `false` to indicate it's done.
 
 This is set through the `DiscordVoiceConnection.SetSpeakingAsync` method and can be checked through the `IsSpeaking` property:
 ```csharp
@@ -65,8 +62,8 @@ while (sendingVoiceData && voice.IsValid)
         voice.SendVoiceData(transferBuffer, 0, read);
     }
     else
-        // Sleep for at least 1ms to avoid burning CPU cycles.
-        Thread.Sleep(1);
+        // Wait for at least 1ms to avoid burning CPU cycles.
+        await Task.Delay(1);
 }
 ```
 
