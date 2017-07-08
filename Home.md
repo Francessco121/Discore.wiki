@@ -1,4 +1,6 @@
 ## Getting Started
+**Note:** If you are migrating from Discore 2.x, please [see the migration guide here](./2.x-to-3.x-Migration-Guide).
+
 ### 1. Acquire Discore
 
 #### Pre-built Downloads
