@@ -2,7 +2,7 @@
 
 [2.x -> 3.x Migration Guide](./2.x-to-3.x-Migration-Guide)
 
-[2.x Wiki](https://bundledsticksinkorperated.github.io/Discore/#/wiki)
+[2.x Wiki](https://bundledsticksinkorperated.github.io/Discore/#/wiki/2x)
 
 ### HTTP
 - [HTTP Clients](./HTTP-Client)
