@@ -1,15 +1,20 @@
 ## Getting Started
 **Note:** If you are migrating from Discore 2.x, please [see the migration guide here](./2.x-to-3.x-Migration-Guide).
 
-### 1. Acquire Discore
+### 1. Check .NET Compatibility
+**Discore currently targets .NET Standard 1.6.**
 
-#### Pre-built Downloads
-[Pre-built releases can be downloaded via NuGet here.](https://www.nuget.org/packages/Discore/)
+See the [.NET Standard documentation](https://docs.microsoft.com/en-us/dotnet/standard/net-standard#net-implementation-support) for compatible .NET implementations.
+
+### 2. Acquire Discore
+
+#### Download from NuGet
+[Releases can be downloaded via NuGet here.](https://www.nuget.org/packages/Discore/)
 
 #### Compile from Source
-The project can be built with [Visual Studio 2017](https://www.visualstudio.com/downloads/) (e.g. via the ".NET Core 1.0 - 1.1 development tools").
+The project can be built with [Visual Studio 2017](https://www.visualstudio.com/downloads/) (e.g. via the ".NET Core cross-platform development" workload).
 
-### 2. (Optional) Try the Example Bot
+### 3. (Optional) Try the Example Bot
 If you wish to test your Discore installation, try this example bot. Just enter your bot's user token for the `TOKEN` constant and fire away!
 
 ```csharp
@@ -76,7 +81,7 @@ namespace DiscorePingPong
 }
 ```
 
-### 3. Start building your own bot
+### 4. Start building your own bot
 All that's left now is to build your bot!
 
 See the following major sections to learn more:
