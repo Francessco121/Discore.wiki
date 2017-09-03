@@ -1,6 +1,6 @@
 Discore caches most of the data received by Discord's WebSocket API in an instance of `Discore.WebSocket.DiscordShardCache` available on a `Shard` through the `Cache` property.
 
-This data can be used to view the state of entity quickly without the need for an HTTP call. For instance, the state of a `DiscordGuild` is kept up-to-date locally in this cache, which means that applications do not always need to wait for `DiscordHttpClient.GetGuild`.
+This data can be used to view the state of an entity quickly without the need for an HTTP call. For instance, the state of a `DiscordGuild` is kept up-to-date locally in this cache, which means that applications do not always need to wait for `DiscordHttpClient.GetGuild`.
 
 ## Using the Cache
 The `DiscordShardCache` class contains a set of methods that, for the most part, mimic `DiscordHttpClient`. For instance, to retrieve a guild:
