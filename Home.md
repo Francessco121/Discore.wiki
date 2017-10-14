@@ -81,7 +81,10 @@ namespace DiscorePingPong
 }
 ```
 
-### 4. Start building your own bot
+### 4. (Optional) Check out other examples
+Discore has a repository dedicated to sample bots, which [can be found here](https://github.com/BundledSticksInkorperated/Discore.Samples).
+
+### 5. Start building your own bot
 All that's left now is to build your bot!
 
 See the following major sections to learn more:
