@@ -1,5 +1,7 @@
 [Home](./Home)
 
+[Bot Samples](https://github.com/BundledSticksInkorperated/Discore.Samples)
+
 [2.x -> 3.x Migration Guide](./2.x-to-3.x-Migration-Guide)
 
 [2.x Wiki](https://bundledsticksinkorperated.github.io/Discore/#/wiki/2x)
