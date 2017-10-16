@@ -33,6 +33,5 @@ Invalidation occurs during the following scenarios:
 - Disposing of the connection
 
 ## Continuation
-For information on how to send/receive voice data see:
+For information on how to sendvoice data see:
 - [Sending Voice Data](./Sending-Voice-Data)
-- [Receiving Voice Data](./Receiving-Voice-Data)
