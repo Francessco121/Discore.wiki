@@ -7,6 +7,7 @@ For more information on this feature [see the Discord documentation](https://dis
 ## Example
 ```csharp
 Stream attachment = ...;
+
 await httpClient.CreateMessage(channelId, attachment, "fileName.jpg", new CreateMessageOptions()
     .SetEmbed(new EmbedOptions()
         .SetImage("attachment://fileName.jpg")
