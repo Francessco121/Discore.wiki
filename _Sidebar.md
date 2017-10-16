@@ -18,7 +18,6 @@
 - [Prerequisites](./Voice-Prerequisites)
 - [Connecting](./Connecting-to-a-Voice-Channel)
 - [Sending Data](./Sending-Voice-Data)
-- [Receiving Data](./Receiving-Voice-Data)
 
 ### Miscellaneous
 - [Permission Checking](./Permission-Checking)
