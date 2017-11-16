@@ -2,7 +2,7 @@
 **Note:** If you are migrating from Discore 2.x, please [see the migration guide here](./2.x-to-3.x-Migration-Guide).
 
 ### 1. Check .NET Compatibility
-**Discore currently targets .NET Standard 1.6.**
+**Discore currently targets .NET Standard 1.5.**
 
 See the [.NET Standard documentation](https://docs.microsoft.com/en-us/dotnet/standard/net-standard#net-implementation-support) for compatible .NET implementations.
 
