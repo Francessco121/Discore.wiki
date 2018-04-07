@@ -2,9 +2,7 @@
 
 [Bot Samples](https://github.com/BundledSticksInkorperated/Discore.Samples)
 
-[2.x -> 3.x Migration Guide](./2.x-to-3.x-Migration-Guide)
-
-[2.x Wiki](https://bundledsticksinkorperated.github.io/Discore/#/wiki/2x)
+[3.x Documentation](https://github.com/BundledSticksInkorperated/Discore/blob/v3/docs/README.md)
 
 ### HTTP
 - [HTTP Clients](./HTTP-Client)
