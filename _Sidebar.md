@@ -2,6 +2,8 @@
 
 [Bot Samples](https://github.com/BundledSticksInkorperated/Discore.Samples)
 
+[2.x Documentation](https://github.com/BundledSticksInkorperated/Discore/blob/v2/docs/README.md)
+
 [3.x Documentation](https://github.com/BundledSticksInkorperated/Discore/blob/v3/docs/README.md)
 
 ### HTTP
