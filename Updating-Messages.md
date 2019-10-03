@@ -12,7 +12,7 @@ shard.Gateway.OnMessageCreated += Gateway_OnMessageCreated;
 
 ...
 
-private static void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
+void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
 {
      // Add each new message to the dictionary.
      messages.TryAdd(e.Message.Id, e.Message);
@@ -27,7 +27,7 @@ shard.Gateway.OnMessageUpdated += Gateway_OnMessageUpdated;
 
 ...
 
-private void Gateway_OnMessageUpdated(object sender, MessageUpdateEventArgs e)
+void Gateway_OnMessageUpdated(object sender, MessageUpdateEventArgs e)
 {
     // Get the old and new partial messages.
     DiscordMessage oldMessage = messages[e.PartialMessage.Id];
