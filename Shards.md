@@ -8,7 +8,7 @@ Creating a shard is as easy as instantiating `Discore.WebSocket.Shard` with the 
 
 ```csharp
 // All that's needed for a single-shard application
-Shard shard = new Shard(TOKEN, shardId: 0, totalShards: 1);
+var shard = new Shard(TOKEN, shardId: 0, totalShards: 1);
 ```
 
 ### Determining How Many Shards an Application Requires
@@ -36,8 +36,10 @@ An optional instance of `ShardStartConfig` can be passed to `StartAsync`. This c
 Example:
 ```csharp
 // Note: config is optional
-ShardStartConfig config = new ShardStartConfig();
-config.GatewayLargeThreshold = 50; // Use minimum threshold
+var config = new ShardStartConfig
+{
+    GatewayLargeThreshold = 50 // Use minimum threshold
+};
 
 // Start the shard
 await shard.StartAsync(config);
