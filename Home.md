@@ -29,10 +29,10 @@ namespace DiscorePingPong
     {
         DiscordHttpClient http;
 
-        public static void Main(string[] args)
+        public static async Task Main()
         {
-            Program program = new Program();
-            program.Run().Wait();
+            var program = new Program();
+            await program.Run();
         }
 
         public async Task Run()
@@ -43,7 +43,7 @@ namespace DiscorePingPong
             http = new DiscordHttpClient(TOKEN);
 
             // Create a single shard.
-            using (Shard shard = new Shard(TOKEN, 0, 1))
+            using (var shard = new Shard(TOKEN, 0, 1))
             {
                 // Subscribe to the message creation event.
                 shard.Gateway.OnMessageCreated += Gateway_OnMessageCreated;
@@ -57,7 +57,7 @@ namespace DiscorePingPong
             }
         }
 
-        private async void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
+        async void Gateway_OnMessageCreated(object sender, MessageEventArgs e)
         {
             Shard shard = e.Shard;
             DiscordMessage message = e.Message;
