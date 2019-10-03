@@ -1,1 +1,0 @@
-&copy; 2018 Bundled Sticks
