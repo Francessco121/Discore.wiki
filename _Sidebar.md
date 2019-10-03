@@ -1,10 +1,10 @@
 [Home](./Home)
 
-[Bot Samples](https://github.com/BundledSticksInkorperated/Discore.Samples)
+[Bot Samples](https://github.com/Francessco121/Discore.Samples)
 
-[2.x Documentation](https://github.com/BundledSticksInkorperated/Discore/blob/v2/docs/README.md)
+[2.x Documentation](https://github.com/Francessco121/Discore/blob/v2/docs/README.md)
 
-[3.x Documentation](https://github.com/BundledSticksInkorperated/Discore/blob/v3/docs/README.md)
+[3.x Documentation](https://github.com/Francessco121/Discore/blob/v3/docs/README.md)
 
 ### HTTP
 - [HTTP Clients](./HTTP-Client)
