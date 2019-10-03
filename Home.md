@@ -11,7 +11,7 @@ See the [.NET Standard documentation](https://docs.microsoft.com/en-us/dotnet/st
 [Releases can be downloaded via NuGet here.](https://www.nuget.org/packages/Discore/)
 
 #### Compile from Source
-The project can be built with [Visual Studio 2017](https://www.visualstudio.com/downloads/) (e.g. via the ".NET Core cross-platform development" workload).
+The project can be built with [Visual Studio 2019](https://www.visualstudio.com/downloads/) (e.g. via the ".NET Core cross-platform development" workload).
 
 ### 3. (Optional) Try the Example Bot
 If you wish to test your Discore installation, try this example bot. Just enter your bot's user token for the `TOKEN` constant and fire away!
@@ -81,7 +81,7 @@ namespace DiscorePingPong
 ```
 
 ### 4. (Optional) Check out other examples
-Discore has a repository dedicated to sample bots, which [can be found here](https://github.com/BundledSticksInkorperated/Discore.Samples).
+Discore has a repository dedicated to sample bots, which [can be found here](https://github.com/Francessco121/Discore.Samples).
 
 ### 5. Start building your own bot
 All that's left now is to build your bot!
