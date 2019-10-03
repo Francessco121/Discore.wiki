@@ -5,7 +5,7 @@ To access the Discord HTTP API through Discore, an instance of `Discore.Http.Dis
 Applications can create as many instances of `DiscordHttpClient` as needed, the only requirement is the bot's user token:
 
 ```csharp
-DiscordHttpClient httpClient = new DiscordHttpClient(TOKEN);
+var httpClient = new DiscordHttpClient(TOKEN);
 ```
 
 ## Using the HTTP Client
