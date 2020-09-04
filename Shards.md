@@ -1,6 +1,6 @@
 In order to work with Discord's WebSocket API through Discore, an instance of `Discore.WebSocket.Shard` is required.
 
-For information on how sharding works with the Discord API, [see Discord's documentation](https://discordapp.com/developers/docs/topics/gateway#sharding).
+For information on how sharding works with the Discord API, [see Discord's documentation](https://discord.com/developers/docs/topics/gateway#sharding).
 
 ## Creating Shards
 
@@ -29,7 +29,7 @@ for (int i = 0; i < totalShards; i++)
 ```
 
 ## Starting a Shard
-Before the WebSocket API can be used, the shard needs to be "started" through the `StartAsync` method. `StartAsync` will return a `Task` that completes when the underlying [Gateway](https://discordapp.com/developers/docs/topics/gateway) connection has fully completed its first handshake. If this handshake fails, a `ShardStartException` will be thrown.
+Before the WebSocket API can be used, the shard needs to be "started" through the `StartAsync` method. `StartAsync` will return a `Task` that completes when the underlying [Gateway](https://discord.com/developers/docs/topics/gateway) connection has fully completed its first handshake. If this handshake fails, a `ShardStartException` will be thrown.
 
 An optional instance of `ShardStartConfig` can be passed to `StartAsync`. This class allows shard-specific configuration of the underlying connection.
 
@@ -46,7 +46,7 @@ await shard.StartAsync(config);
 ```
 
 ## Automatic Shard Reconnection
-Once a shard has been started, it will continue to reconnect/resume as needed ([see the Discord documentation for more information](https://discordapp.com/developers/docs/topics/gateway#resuming)) unless a fatal error is encountered. Everytime the `Shard` automatically reconnects, the `OnReconnected` event will be fired specifying whether the connection resumed or created a new session.
+Once a shard has been started, it will continue to reconnect/resume as needed ([see the Discord documentation for more information](https://discord.com/developers/docs/topics/gateway#resuming)) unless a fatal error is encountered. Everytime the `Shard` automatically reconnects, the `OnReconnected` event will be fired specifying whether the connection resumed or created a new session.
 
 The `OnReconnected` event is especially useful for maintaining a bot's user status. Everytime the underlying connection is forced to create a new session, this status is cleared.
 

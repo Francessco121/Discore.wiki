@@ -2,7 +2,7 @@ When uploading files as attachments via the `CreateMessage` methods, these attac
 
 To do this, simply pass the string `"attachment://file_name.ext"` to `EmbedOptions.SetImage` where `file_name.ext` is the exact name used when calling `CreateMessage`.
 
-For more information on this feature [see the Discord documentation](https://discordapp.com/developers/docs/resources/channel#create-message-using-attachments-within-embeds).
+For more information on this feature [see the Discord documentation](https://discord.com/developers/docs/resources/channel#create-message-using-attachments-within-embeds).
 
 ## Example
 ```csharp

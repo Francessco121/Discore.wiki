@@ -9,9 +9,9 @@ var httpClient = new DiscordHttpClient(TOKEN);
 ```
 
 ## Using the HTTP Client
-Every supported HTTP endpoint is available as a method on `DiscordHttpClient` named consistently with the actual endpoint's name documented [in Discord's API documentation](https://discordapp.com/developers/docs/intro).
+Every supported HTTP endpoint is available as a method on `DiscordHttpClient` named consistently with the actual endpoint's name documented [in Discord's API documentation](https://discord.com/developers/docs/intro).
 
-For example, to use the [create message](https://discordapp.com/developers/docs/resources/channel#create-message) endpoint:
+For example, to use the [create message](https://discord.com/developers/docs/resources/channel#create-message) endpoint:
 
 ```csharp
 await httpClient.CreateMessage(channelId, "Hello World!");
