@@ -2,10 +2,6 @@
 
 [Bot Samples](https://github.com/Francessco121/Discore.Samples)
 
-[2.x Documentation](https://github.com/Francessco121/Discore/blob/v2/docs/README.md)
-
-[3.x Documentation](https://github.com/Francessco121/Discore/blob/v3/docs/README.md)
-
 ### HTTP
 - [HTTP Clients](./HTTP-Client)
 
